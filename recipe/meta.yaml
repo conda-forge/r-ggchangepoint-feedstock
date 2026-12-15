@@ -1,4 +1,4 @@
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ggchangepoint_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggchangepoint/ggchangepoint_{{ version }}.tar.gz
-  sha256: a577505ecf2ca7dfc8637a9fca865b1833426a752e7f2ce0b03a1de61c2522cf
+  sha256: a6f8b521613341c978268918673e2b65c56d6bd3ea5b4a8d4466161f10a385db
 
 build:
   number: 0
