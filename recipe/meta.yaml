@@ -3,7 +3,7 @@
 
 package:
   name: r-ggchangepoint
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a6f8b521613341c978268918673e2b65c56d6bd3ea5b4a8d4466161f10a385db
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
